@@ -1,0 +1,22 @@
+<resources>
+    <color name="teal">#2A8C82</color>
+    <color name="teal_soft">#DDF0EE</color>
+    <color name="rose">#E58C8A</color>
+    <color name="rose_dark">#B5504D</color>
+    <color name="rose_soft">#FBE4E3</color>
+    <color name="saffron">#F2B84B</color>
+    <color name="saffron_dark">#9A6B0C</color>
+    <color name="saffron_soft">#FDF1D8</color>
+    <color name="lavender_soft">#ECE6F5</color>
+    <color name="lavender_dark">#5B4A82</color>
+    <color name="cream">#FFF9F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_main">#2E2A33</color>
+    <color name="teal_dark">#00695C</color>
+    <color name="text_soft">#78909C</color>
+
+    <color name="alert_red">#D62F3A</color>
+    <color name="alert_soft">#FDECEE</color>
+
+
+</resources>

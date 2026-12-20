@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Rowch.Splash"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="android:windowFullscreen">true</item>
+
+        <item name="android:windowBackground">
+            @drawable/bg_splash
+        </item>
+
+        <item name="android:navigationBarColor">
+            #00695C
+        </item>
+
+    </style>
+</resources>
